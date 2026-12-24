@@ -8,6 +8,8 @@ FitMirror is a fashion-tech prototype for exploring clothing before buying. Its 
 
 This release contains the responsive React homepage and project setup. It does not upload photographs, generate try-on images, or estimate garment fit. The artwork is an illustration, not an AI result. Those features will be added in later stages using a real virtual try-on provider or an explicitly labelled demo mode.
 
+**Website:** [Open FitMirror](https://vishnupirikiti45-bot.github.io/fitmirror/)
+
 ## Technologies
 
 - Frontend: React, Vite, JavaScript, CSS
@@ -39,6 +41,8 @@ npm run build
 The Django backend and AI integration are **not implemented in Stage 1**. `backend/requirements.txt` records the planned backend dependencies; there is not yet a Django server to start. The `.env.example` file documents server-side settings for later stages. Copy it to `.env` when the backend is implemented and replace the placeholder values.
 
 Keep any AI provider key in the backend environment as `VTON_API_KEY`. Never put provider secrets in frontend code or in variables prefixed with `VITE_`.
+
+GitHub Actions builds the Vite app and publishes `frontend/dist` to GitHub Pages.
 
 ## Planned development stages
 
