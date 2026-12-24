@@ -82,11 +82,11 @@ function StageNotice({ onClose, onRoadmap }) {
           ×
         </button>
         <span className="dialog-kicker">A NOTE FROM FITMIRROR</span>
-        <h2 id="stage-notice-title">The fitting room is taking shape.</h2>
+        <h2 id="stage-notice-title">The try-on flow starts in a later stage.</h2>
         <p>
-          This is Stage 1: the homepage. Photo uploads, garment selection, fit
-          analysis and AI-generated try-on images are not available yet. Nothing
-          is uploaded or generated on this page.
+          This is Stage 1: the homepage and interface plan. Photo uploads,
+          garment selection, fit analysis and AI-generated views are not
+          connected yet. Nothing is uploaded or generated on this page.
         </p>
         <button className="button button--dark dialog-action" onClick={onRoadmap} type="button">
           Explore the roadmap <ArrowIcon />
@@ -98,23 +98,23 @@ function StageNotice({ onClose, onRoadmap }) {
 
 const roadmap = [
   {
-    number: "01",
-    status: "AVAILABLE NOW",
-    title: "Start with the idea",
-    description: "A clear, welcoming home for a more confident way to shop.",
+    number: "STEP 01",
+    status: "STAGE 2",
+    title: "Upload your photo",
+    description: "Use a clear, well-lit full-body photo. Upload, preview and replacement controls are coming next.",
     active: true,
   },
   {
-    number: "02",
-    status: "NEXT UP",
-    title: "Bring your photo",
-    description: "Add a private photo and a clothing image, with clear upload controls.",
+    number: "STEP 02",
+    status: "STAGES 2–3",
+    title: "Select your product",
+    description: "Choose a clothing category and add height and weight. Fit Insights need garment measurements; without them, fit will be marked insufficient.",
   },
   {
-    number: "03",
-    status: "IN DEVELOPMENT",
-    title: "See a real try-on",
-    description: "Connect a real virtual try-on model. Demo output will always be labelled.",
+    number: "STEP 03",
+    status: "STAGES 4–5",
+    title: "Generate four views",
+    description: "A real, validated workflow must keep the same person and garment across front, left, right and back—not rotate or flip one photo.",
   },
 ];
 
@@ -146,11 +146,10 @@ function App() {
         <section aria-labelledby="hero-title" className="hero section-wrap">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow__line" /> THE FUTURE OF THE FITTING ROOM</div>
-            <h1 id="hero-title">Try Before You Buy <span>– Your Virtual Dressing Room</span></h1>
+            <h1 id="hero-title">Your Style. Your Fit. <span>Your Virtual Try-On.</span></h1>
             <p className="hero-lede">
-              Experience your favourite fashion on your own body before
-              purchasing. Upload your photo, select your outfit and discover
-              your virtual look.
+              Upload your photo, select your favourite outfit and see how it
+              looks on you from every angle before buying.
             </p>
             <div className="hero-actions">
               <button className="button button--dark" onClick={() => setShowStageNotice(true)} type="button">
@@ -163,7 +162,7 @@ function App() {
               <span>No login, subscriptions or payment to explore</span>
             </div>
             <div className="stage-progress">
-              <span className="stage-progress__number">01 <i>/ 09</i></span>
+              <span className="stage-progress__number">01 <i>/ 08</i></span>
               <span className="stage-progress__rule"><span /></span>
               <span className="stage-progress__label">PROTOTYPE IN PROGRESS</span>
             </div>
@@ -192,7 +191,7 @@ function App() {
           <div className="section-heading">
             <div>
               <div className="eyebrow"><span className="eyebrow__line" /> BUILDING FITMIRROR, STEP BY STEP</div>
-              <h2 id="how-title">A better fitting room, <em>thoughtfully built.</em></h2>
+              <h2 id="how-title">Your try-on, <em>built in clear steps.</em></h2>
             </div>
             <p>Each step is designed around clarity, privacy, and a more useful shopping decision.</p>
           </div>
@@ -217,10 +216,10 @@ function App() {
             <div className="eyebrow">BUILT WITH CARE</div>
             <h2 id="privacy-title">Your photo is personal. <em>Your choice comes first.</em></h2>
             <p>
-              This homepage does not ask for or upload photos. When photo features
-              arrive, we’ll explain how temporary image handling works before
-              processing begins. Your images won’t be used for model training
-              without your explicit consent.
+              This homepage does not ask for or upload photos. The planned
+              backend will use temporary processing and delete uploaded images
+              after the job. Customer photos will never be used for model
+              training without explicit consent.
             </p>
           </div>
           <span className="privacy-section__tag">PRIVACY BY DESIGN</span>
