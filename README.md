@@ -4,9 +4,9 @@ FitMirror is a fashion-tech prototype for exploring clothing before buying. Its 
 
 ## Current progress
 
-**Stage 1 of 9: homepage — complete.**
+**Stage 1 of 8: homepage and interface plan — complete.**
 
-This release contains the responsive React homepage and project setup. It does not upload photographs, generate try-on images, or estimate garment fit. The artwork is an illustration, not an AI result. Those features will be added in later stages using a real virtual try-on provider or an explicitly labelled demo mode.
+This release contains the responsive React homepage and a transparent three-step plan. It does not upload photographs, generate try-on images, or estimate garment fit. The artwork is an illustration, not an AI result. Those features will be added in later stages using a real virtual try-on provider or an explicitly labelled demo mode.
 
 **Website:** [Open FitMirror](https://vishnupirikiti45-bot.github.io/fitmirror/)
 
@@ -46,12 +46,11 @@ GitHub Actions builds the Vite app and publishes `frontend/dist` to GitHub Pages
 
 ## Planned development stages
 
-1. Homepage and frontend foundation — complete.
-2. Customer photo upload and local preview.
-3. Garment image upload and preview.
-4. Django REST API and temporary image handling.
-5. Modular integration with a real virtual try-on provider.
-6. Measurement-based fit estimates with an explanation or an insufficient-data result.
-7. Original/product/result comparison and downloads.
-8. End-to-end testing.
-9. Deployment preparation and privacy review.
+1. Homepage and interface plan — complete.
+2. Customer and product image uploads.
+3. Django REST API and temporary image handling.
+4. Investigate and integrate a real virtual try-on provider.
+5. Coordinate identity-consistent front, left, right and back generation.
+6. Result dashboard and fit information.
+7. End-to-end testing.
+8. Deployment preparation and privacy review.
